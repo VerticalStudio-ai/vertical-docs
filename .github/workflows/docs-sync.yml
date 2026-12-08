@@ -68,7 +68,7 @@ jobs:
           mkdir "$GITHUB_WORKSPACE/.vdocs"
           tar -xzf vertical-docs-*.tgz -C "$GITHUB_WORKSPACE/.vdocs" --strip-components 1 package/WRITING.md
       # The agent reads, searches and edits files. It has no shell, so it cannot run the code it reads.
-      - uses: anthropics/claude-code-action@cc98b3ae241b0fcfb6a42a2690751afffecb4452 # v1.0.278
+      - uses: anthropics/claude-code-action@55f40d5a5f8e26ab89392273c9ba4aa91db07a19 # v1.0.295
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           github_token: ${{ github.token }}
@@ -112,7 +112,7 @@ jobs:
           name: docs-patch
           path: ${{ runner.temp }}
       - run: git apply --allow-empty "$RUNNER_TEMP/docs.patch"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
       # As in the kit's own install, no dependency runs an install script: none needs one.
