@@ -44,7 +44,7 @@
 		"prepack": "tsc src/cli.ts --ignoreConfig --outDir lib --rootDir src --module nodenext --types node --rewriteRelativeImportExtensions"
 	},
 	"dependencies": {
-		"@astrojs/markdown-satteri": "^0.4.10",
+		"@astrojs/markdown-satteri": "^0.5.0",
 		"@modelcontextprotocol/server": "^2.4.0",
 		"astro": "^7.4.12",
 		"github-slugger": "^2.0.0",
